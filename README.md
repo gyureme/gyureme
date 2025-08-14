@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Guilherme!
 
-<!--
-**gyureme/gyureme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Estudante de Análise e Desenvolvimento de Sistemas**  
+🔐 **Foco em Cybersecurity & Ethical Hacking**  
+💻 Aprendendo **Pentest, Redes e Segurança de Sistemas**  
+🚀 Construindo portfólio com laboratórios e projetos práticos
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias e Ferramentas que estou aprendendo:
+- **Sistemas Operacionais:** Linux (Kali), Windows Server
+- **Segurança:** Metasploit, Nmap, Wireshark, Burp Suite
+- **Programação:** Java, SQL, Javascript
+- **Infraestrutura:** Redes de computadores, VirtualBox
+
+---
+
+## 📌 Objetivos atuais:
+- Montar e documentar um **laboratório de Cybersecurity**
+- Participar de **CTFs** e desafios de segurança
+- Criar projetos práticos e postar no GitHub
+
+---
+
+## 📫 Como me encontrar:
+- [LinkedIn](https://www.linkedin.com/in/guilherme-duarte-faria-25b578335)
+- 📧 **Email:** sphgui6@gmail.com
+
+---
+
+💡 *"Segurança não é um produto, é um processo." — Bruce Schneier*
